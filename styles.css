@@ -1,0 +1,28 @@
+:root{
+  --color: white;
+  --text-color: black;
+  --secondary-text: #5C6AC4;
+  --accent-color: blue;
+}
+.darkmode{
+  --color: black;
+  --text-color: white;
+  --secondary-text: #5C6AC4;
+  --accent-color: blue;
+}
+#theme-switch{
+  height: 50px;
+  width: 50px;
+  border-radius: 20px;
+  background-color: var(--accent-color);
+  color: var(--color);
+}
+
+body{
+  background-color: var(--color);
+  padding: 25px;
+  color: var(--text-color);
+}
+.title {
+	color: var(--secondary-text);
+}
